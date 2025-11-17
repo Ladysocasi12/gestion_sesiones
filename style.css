@@ -1,0 +1,247 @@
+/* Estilo general */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f2f6ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Tarjeta */
+.card {
+    background: #ffffff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #3a4a78;
+}
+
+/* Formularios */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #d1d9e6;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    width: 95%;
+    padding: 12px;
+    background: #4c70ff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #3b5ae0;
+}
+
+a {
+    display: block;
+    margin-top: 15px;
+    color: #4c70ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard */
+.dashboard {
+    width: 450px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.error-box {
+    background: #ffdddd;
+    color: #c0392b;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-left: 5px solid #e74c3c;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.success-box {
+    background: #d1f7d1;
+    color: #2e7d32;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-left: 5px solid #43a047;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* ESTILOS PARA VALIDACIÓN DE CONTRASEÑA */
+.password-rules {
+    text-align: left;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.password-rules p {
+    margin: 4px 0;
+}
+
+.valid {
+    color: green;
+    font-weight: bold;
+}
+
+.invalid {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* Barra de fortaleza */
+#strength-bar {
+    width: 90%;
+    height: 8px;
+    background: #e0e0e0;
+    margin: 8px auto;
+    border-radius: 6px;
+}
+
+#strength-level {
+    height: 100%;
+    width: 0%;
+    border-radius: 6px;
+    transition: width 0.3s ease;
+}
+
+.strength-label {
+    font-size: 12px;
+    margin-top: 3px;
+    text-align: left;
+}
+
+/* Reglas de contraseña – elegantes */
+.rules-box {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #555;
+    text-align: left;
+    line-height: 1.4;
+}
+
+.rules-box p {
+    margin: 3px 0;
+}
+
+.password-rules p {
+    font-size: 12px;
+    margin: 3px 0;
+    color: #555;
+}
+
+/*TABLA DE USUARIOS */
+
+.card-users {
+    width: 90%;
+    max-width: 950px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(177, 204, 27, 0.12);
+}
+
+.card-users h2 {
+    color: #3a4a78;
+    margin-bottom: 18px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.table-users {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-users th {
+    background: #4c70ff;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+    text-align: left;
+}
+
+.table-users td {
+    padding: 12px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+.table-users tr:hover {
+    background: #eef2ff;
+}
+
+.action-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+.action-edit {
+    background: #f1c40f;
+}
+
+.action-edit:hover {
+    background: #d4ac0d;
+}
+
+.action-delete {
+    background: #e74c3c;
+}
+
+.action-delete:hover {
+    background: #c0392b;
+}
+
+.disabled-btn {
+    color: gray;
+    font-size: 13px;
+}
+
+.btn-back-home {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 20px;
+    background: #4c70ff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.btn-back-home:hover {
+    background: #3b5ae0;
+}
